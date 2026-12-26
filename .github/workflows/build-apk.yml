@@ -4,7 +4,7 @@ on:
   push:
     paths:
       - 'NEXUS-Phase10-Fixed.zip'
-      - '.github/workflows/build-apk.yml'
+      - 'nexus-ui/**'\n      - '.github/workflows/build-apk.yml'
   workflow_dispatch:
 
 permissions:
